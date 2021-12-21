@@ -38,8 +38,4 @@
 - 개발 언어: Python, Kotlin(Android)
 - DB: MariaDB
 - 사용 프레임워크: Twisted(웹, DB), Gstreamer(RTSP 릴레이 서버)
-- 주요 라이브러리
-  - DMR 웹: klein
-  - DMR RTSP 릴레이 서버: Gstreamer
-  - 안드로이드 클라이언트: LibVLC
-
+- 주요 라이브러리: klein(웹, Twisted 기반), Gstreamer, LibVLC
